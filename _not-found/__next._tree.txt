@@ -1,7 +1,7 @@
 :HL["/hs-landing-concept9/_next/static/chunks/339svzfggyl_c.css","style"]
 :HL["/hs-landing-concept9/_next/static/chunks/31gy9itzr3g4b.css","style"]
 :HL["/hs-landing-concept9/_next/static/chunks/1d5z_5w8a_50k.css","style"]
-:HL["/hs-landing-concept9/_next/static/chunks/2yn6xqdjvuwh6.css","style"]
+:HL["/hs-landing-concept9/_next/static/chunks/19j456kwmcgq_.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"d4mvinULGsRorXgkTagbZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Y4CT5RB5p0VSV4trznQHK","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
