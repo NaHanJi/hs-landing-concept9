@@ -8,4 +8,4 @@
 :HL["/hs-landing-concept9/_next/static/media/c3913cede75b2e08-s.p.3s8yog2ik4-yl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"tolvar","h":96,"c":"$Q2"}]]
-0:{"b":"uCjsji1zRPEDD8V_hgFMo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"zktnN2Wn1hWFbHwn3PdxN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
